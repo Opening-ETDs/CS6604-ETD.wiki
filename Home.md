@@ -43,7 +43,8 @@ A lot of techniques that exist for processing digital documents do not extend we
 
 * **Categorization**: As part of the project, we aim to perform multi-class classification of ETD documents using the [ProQuest subject categories](https://media2.proquest.com/documents/subject-categories-academic.pdf) as the target classification system.
 
-## Data: Virginia Tech collection of ETDs
+## Data: 
+Virginia Tech collection of ETDs
 
 ## Tools:
 
