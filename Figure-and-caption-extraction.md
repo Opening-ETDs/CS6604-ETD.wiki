@@ -1,4 +1,4 @@
-# Figure and Caption Extraction — Detailed Plan
+# Figure and Caption Extraction
 
 ## Related Works
 
