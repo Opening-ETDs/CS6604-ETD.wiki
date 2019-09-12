@@ -1,4 +1,4 @@
-# Citation Parsing — Detailed Plan
+# Citation Parsing
 
 ## Related Works
 
