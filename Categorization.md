@@ -1,4 +1,4 @@
-# Categorization — Detailed Plan
+# Categorization
 
 ## Related Works
 
