@@ -4,7 +4,6 @@
 <td colspan="3"><strong>Calendar and Events</strong></td>
 <td></td>
 <td></td>
-<td></td>
 </tr>
 <tr>
 <td><strong>Week</strong></td>
