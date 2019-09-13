@@ -1,6 +1,10 @@
 # Citation Parsing
 
+## Resources
+
 ## Related Works
+
+## Approach
 
 ## Experiments
 
