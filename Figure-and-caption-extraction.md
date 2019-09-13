@@ -1,5 +1,7 @@
 # Figure and Caption Extraction
 
+## Resources
+
 ## Related Works
 
 ## Experiments
