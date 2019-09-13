@@ -5,12 +5,12 @@ Identifying methods to accurately extract information (citation, tables, figures
 
 ## List of People (and contact information): 
 
-* Bill Ingram <waingram@vt.edu> - contact
-* Bipasha Banerjee <bipashabanerjee@vt.edu>
-* Palakh Mignonne Jude <jpalakhmignonne@vt.edu>
-* John Aromando <jaromando@vt.edu>
-* Sampanna Yashwant Kahu <sampanna@vt.edu>
-* Abhimanyu Chadha <abhimanyu16@vt.edu>
+* Bill Ingram 
+* Bipasha Banerjee 
+* Palakh Mignonne Jude 
+* John Aromando
+* Sampanna Yashwant Kahu 
+* Abhimanyu Chadha 
 
 ## Deliverables: 
 A diverse collection of ETDs,  as well as the service on top for extraction information and classifying the ETDs.
