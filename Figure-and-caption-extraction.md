@@ -14,21 +14,7 @@ As of Sep 13, 2019, the original deepfigures-open repository does not compile ou
 
 Pre-built docker images: https://hub.docker.com/r/sampyash/vt_cs_6604_digital_libraries/tags
 
+__**Final code and instructions to run it**__ : https://github.com/SampannaKahu/deepfigures-open
+
 ## Related Works
 Extracting Scientific Figures with Distantly Supervised Neural Networks https://arxiv.org/pdf/1804.02445.pdf
-
-## Approach
-
-## Experiments
-
-## Evaluation 
-
-## Final Deliverables 
-
-* Software 
-
-* Generated Models 
-
-* Experimental Data 
-
-* Documentation 
