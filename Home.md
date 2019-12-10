@@ -30,6 +30,7 @@ Our approach to **classification** will involve dropping the top most level of P
   * [Team 16](http://hdl.handle.net/10919/86406)
 * Ashish Baghudana's text summarization project
 * [Neural-ParsCit](https://github.com/WING-NUS/Neural-ParsCit)
+* [Deepfigures-open](https://arxiv.org/pdf/1804.02445.pdf) [Github](https://github.com/SampannaKahu/deepfigures-open)
 
 ## Description: 
 A lot of techniques that exist for processing digital documents do not extend well to book length documents such as theses and dissertations. Thus, there is a need to develop techniques that are capable of extracting information from book length documents.
