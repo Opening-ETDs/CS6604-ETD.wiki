@@ -10,7 +10,6 @@ Identifying methods to accurately extract information (citation, tables, figures
 * Palakh Mignonne Jude 
 * John Aromando
 * Sampanna Yashwant Kahu 
-* Abhimanyu Chadha 
 
 ## Deliverables: 
 A diverse collection of ETDs,  as well as the service on top for extraction information and classifying the ETDs.
